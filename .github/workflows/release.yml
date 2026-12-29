@@ -1,0 +1,25 @@
+# Pushing a version tag such as v1.0.0 lists that version under Releases, with the game attached.
+name: Release
+on:
+  push:
+    tags: ["v*.*.*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ github.ref_name }}
+      REPO: ${{ github.repository }}
+    steps:
+      - name: List the release
+        run: |
+          set -euo pipefail
+          git clone --quiet --depth 1 --branch "$TAG" "https://github.com/$REPO.git" game
+          cd game
+          test "v$(jq -r .version latest.json)" = "$TAG"
+          jq -r .notes latest.json > ../notes.md
+          printf '\nDownload **MesaRush.zip**, unzip it into its own folder and open MesaRush.exe (64-bit Windows).\nCopies you already have update themselves.\n' >> ../notes.md
+          gh release create "$TAG" MesaRush.zip --repo "$REPO" --verify-tag --title "Mesa Rush ${TAG#v}" --notes-file ../notes.md
