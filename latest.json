@@ -1,7 +1,7 @@
 {
- "version": "1.0.0",
- "notes": "The first version to share: solo, team up, versus, an eight-team cup, and online play for two.",
+ "version": "1.1.0",
+ "notes": "Music and sound in the menus, quiet drums in matches, and tunes for winning and losing. A new Settings screen: volumes, your own buttons for keyboard, mouse and controller, fullscreen and graphics. And an Exit game button, at last.",
  "engine": "4.7.0 5b4e0cb0f",
- "size": 5022800,
- "sha256": "99ffca546cff4669019543d526ccf8c0edffb7a2ca1a12de7e095ec062a24e35"
+ "size": 7013292,
+ "sha256": "b163e8adc7ef44fb7b05f6785e37b69c24ca1ef788ad299cdcf85b2d2632fd04"
 }
