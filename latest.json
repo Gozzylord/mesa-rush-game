@@ -1,7 +1,7 @@
 {
- "version": "1.1.0",
- "notes": "Music and sound in the menus, quiet drums in matches, and tunes for winning and losing. A new Settings screen: volumes, your own buttons for keyboard, mouse and controller, fullscreen and graphics. And an Exit game button, at last.",
+ "version": "1.1.1",
+ "notes": "Fixes a crash in online play: when the host left, the other player's game could close. Now you're told, and taken back to the title.",
  "engine": "4.7.0 5b4e0cb0f",
- "size": 7013292,
- "sha256": "b163e8adc7ef44fb7b05f6785e37b69c24ca1ef788ad299cdcf85b2d2632fd04"
+ "size": 7013756,
+ "sha256": "d9b70bc81cc6df9810604af85776bcb2a17e6bb347d6f894b446341ac84972b5"
 }
